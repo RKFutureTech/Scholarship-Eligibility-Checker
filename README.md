@@ -1,5 +1,5 @@
 🎓 Scholarship Eligibility Test Using Python
-📌 Project Overview 
+📌 Project Overview  
 
 The Scholarship Eligibility Test is a Python-based project designed to determine whether a student is eligible for a scholarship based on predefined eligibility criteria.
 
